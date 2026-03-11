@@ -1,0 +1,7 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+SQLAlchemy==2.0.29
+pg8000==1.31.2
+requests==2.31.0
+dlt[postgres]==1.23.0
+
