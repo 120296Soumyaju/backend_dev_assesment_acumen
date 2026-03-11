@@ -33,6 +33,10 @@ services:
     environment:
       DATABASE_URL: postgresql+pg8000://postgres:password@postgres:5432/customer_db
       FLASK_BASE_URL: http://mock-server:5000
+      CUSTOMER_PIPELINE__DESTINATION__POSTGRES__CREDENTIALS__HOST: postgres
+      CUSTOMER_PIPELINE__DESTINATION__POSTGRES__CREDENTIALS__DATABASE: customer_db
+      CUSTOMER_PIPELINE__DESTINATION__POSTGRES__CREDENTIALS__USERNAME: postgres
+      CUSTOMER_PIPELINE__DESTINATION__POSTGRES__CREDENTIALS__PASSWORD: password
 
 version: "3.9"
 
