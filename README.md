@@ -83,6 +83,10 @@ Ingest data:
 curl.exe -X POST "http://localhost:8000/api/ingest"
 ```
 
+Postman:
+- `POST` `http://localhost:8000/api/ingest`
+- Request body: none / empty
+
 Get customers from PostgreSQL via FastAPI:
 
 ```bash
